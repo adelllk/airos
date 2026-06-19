@@ -1,0 +1,3 @@
+Aviator Code,Departure Base,Arrival City,Date Of Flight,Number of Passengers,How Much We Made,Plane Size,customer_country_origin
+F101,JFK,LHR,2023-10-01,150,50000.00,300,USA
+F102,CDG,DXB,2023-10-02,200,85000.00,350,FRA
